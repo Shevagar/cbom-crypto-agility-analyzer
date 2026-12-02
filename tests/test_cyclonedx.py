@@ -1,3 +1,6 @@
+# Copyright 2026 Shivani Agarwal
+# SPDX-License-Identifier: Apache-2.0
+
 import unittest
 from cbom_analyzer.cyclonedx import build_cyclonedx
 from cbom_analyzer.scanner import CryptoAsset

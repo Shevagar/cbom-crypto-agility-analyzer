@@ -1,3 +1,8 @@
+/*
+ * Copyright 2026 Shivani Agarwal
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
 /* Fictional TPM-backed device identity example. */
 #include <tss2/tss2_esys.h>
 

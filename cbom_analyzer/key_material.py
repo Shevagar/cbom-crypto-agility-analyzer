@@ -1,3 +1,6 @@
+# Copyright 2026 Shivani Agarwal
+# SPDX-License-Identifier: Apache-2.0
+
 import re
 from dataclasses import asdict, dataclass
 from pathlib import Path

@@ -1,3 +1,6 @@
+# Copyright 2026 Shivani Agarwal
+# SPDX-License-Identifier: Apache-2.0
+
 import re
 from dataclasses import dataclass
 from typing import Optional, Pattern

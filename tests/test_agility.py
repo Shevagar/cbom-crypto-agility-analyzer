@@ -1,3 +1,6 @@
+# Copyright 2026 Shivani Agarwal
+# SPDX-License-Identifier: Apache-2.0
+
 import unittest
 from cbom_analyzer.agility import assess_migration, build_roadmap
 from cbom_analyzer.correlation import CryptoRelationship

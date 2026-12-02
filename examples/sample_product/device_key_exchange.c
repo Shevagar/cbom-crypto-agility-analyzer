@@ -1,3 +1,8 @@
+/*
+ * Copyright 2026 Shivani Agarwal
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
 #include <openssl/evp.h>
 
 /* Fictional device key-establishment example for PQC migration analysis. */

@@ -1,3 +1,6 @@
+# Copyright 2026 Shivani Agarwal
+# SPDX-License-Identifier: Apache-2.0
+
 import unittest
 from cbom_analyzer.gate import DEFAULT_POLICY, evaluate_gate, gate_passed
 from cbom_analyzer.key_material import KeyMaterialAsset

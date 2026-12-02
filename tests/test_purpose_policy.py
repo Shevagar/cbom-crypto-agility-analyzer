@@ -1,3 +1,6 @@
+# Copyright 2026 Shivani Agarwal
+# SPDX-License-Identifier: Apache-2.0
+
 import unittest
 from cbom_analyzer.policy import evaluate
 from cbom_analyzer.purpose import infer_purpose, pqc_family_for
