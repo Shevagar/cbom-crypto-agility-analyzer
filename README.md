@@ -112,4 +112,4 @@ Next engineering milestones include configurable policy profiles, richer X.509/D
 
 ## License
 
-MIT
+Licensed under the Apache License, Version 2.0 (Apache-2.0). See [LICENSE](LICENSE) for details.
